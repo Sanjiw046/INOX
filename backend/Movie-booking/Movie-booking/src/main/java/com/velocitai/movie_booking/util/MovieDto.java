@@ -44,4 +44,64 @@ public class MovieDto {
         this.genre = movie.getGenre();
         this.movieImage = movie.getMovieImage();
     }
+
+	public long getId() {
+		return id;
+	}
+
+	public void setId(long id) {
+		this.id = id;
+	}
+
+	public String getMoviename() {
+		return moviename;
+	}
+
+	public void setMoviename(String moviename) {
+		this.moviename = moviename;
+	}
+
+	public String getMovieLanguage() {
+		return movieLanguage;
+	}
+
+	public void setMovieLanguage(String movieLanguage) {
+		this.movieLanguage = movieLanguage;
+	}
+
+	public LocalTime getDuration() {
+		return duration;
+	}
+
+	public void setDuration(LocalTime duration) {
+		this.duration = duration;
+	}
+
+	public String getGenre() {
+		return genre;
+	}
+
+	public void setGenre(String genre) {
+		this.genre = genre;
+	}
+
+	public String getMovieImage() {
+		return movieImage;
+	}
+
+	public void setMovieImage(String movieImage) {
+		this.movieImage = movieImage;
+	}
+
+	public Set<Show> getShows() {
+		return shows;
+	}
+
+	public void setShows(Set<Show> shows) {
+		this.shows = shows;
+	}
+    
+    
 }
+
+

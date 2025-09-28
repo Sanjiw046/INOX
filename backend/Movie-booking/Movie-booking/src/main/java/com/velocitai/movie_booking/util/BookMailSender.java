@@ -24,7 +24,7 @@ public class BookMailSender {
 			 javaMailSender.send(mail);
 			
 		} catch (Exception e) {
-			log.error("Exception while sendEmail ",e);
+			System.out.println();
 		}
 	 }
 }

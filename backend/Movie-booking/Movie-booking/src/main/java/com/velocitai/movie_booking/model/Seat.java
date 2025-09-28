@@ -40,5 +40,42 @@ public class Seat {
 	private SeatType type;
 	@ManyToOne(cascade =  CascadeType.ALL)
 	private Show show;
+	public Long getId() {
+		return id;
+	}
+	public void setId(Long id) {
+		this.id = id;
+	}
+	public String getSeatNumber() {
+		return seatNumber;
+	}
+	public void setSeatNumber(String seatNumber) {
+		this.seatNumber = seatNumber;
+	}
+	public int getPrice() {
+		return price;
+	}
+	public void setPrice(int price) {
+		this.price = price;
+	}
+	public boolean isBooked() {
+		return booked;
+	}
+	public void setBooked(boolean booked) {
+		this.booked = booked;
+	}
+	public SeatType getType() {
+		return type;
+	}
+	public void setType(SeatType type) {
+		this.type = type;
+	}
+	public Show getShow() {
+		return show;
+	}
+	public void setShow(Show show) {
+		this.show = show;
+	}
+	
 	
 }

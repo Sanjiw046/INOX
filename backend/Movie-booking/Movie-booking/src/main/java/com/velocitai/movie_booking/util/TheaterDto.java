@@ -22,6 +22,30 @@ public class TheaterDto {
 		this.address = theater.getAddress();
 		
 	}
+	public long getId() {
+		return id;
+	}
+	public void setId(long id) {
+		this.id = id;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getAddress() {
+		return address;
+	}
+	public void setAddress(String address) {
+		this.address = address;
+	}
+	public List<MovieDto> getMovies() {
+		return movies;
+	}
+	public void setMovies(List<MovieDto> movies) {
+		this.movies = movies;
+	}
 	
 	
 	

@@ -43,6 +43,43 @@ public class Theater {
 	@JsonIgnore
 	@OneToMany
 	private List<Movie> movies;
+	public long getId() {
+		return id;
+	}
+	public void setId(long id) {
+		this.id = id;
+	}
+	public String getName() {
+		return name;
+	}
+	public void setName(String name) {
+		this.name = name;
+	}
+	public String getAddress() {
+		return address;
+	}
+	public void setAddress(String address) {
+		this.address = address;
+	}
+	public City getCity() {
+		return city;
+	}
+	public void setCity(City city) {
+		this.city = city;
+	}
+	public List<Show> getShowTimes() {
+		return showTimes;
+	}
+	public void setShowTimes(List<Show> showTimes) {
+		this.showTimes = showTimes;
+	}
+	public List<Movie> getMovies() {
+		return movies;
+	}
+	public void setMovies(List<Movie> movies) {
+		this.movies = movies;
+	}
     
+	
 	
 }

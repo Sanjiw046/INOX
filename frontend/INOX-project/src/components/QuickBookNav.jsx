@@ -83,7 +83,7 @@ const QuickBookNav = () => {
             onChange={handleChange}
           >
             <option value="">{`Select ${change}`}</option>
-            {(change === "Movie" ? fetchedMovieData : fetchedCinemaData).map(
+            {(change === "Movie" ? fetchedMovieData : fetchedCinemaData)?.map(
               (item, index) => (
                 <option key={index} value={item.moviename}>
                   {item.moviename || item.name}
@@ -114,7 +114,7 @@ const QuickBookNav = () => {
             <option value="">{`Select ${
               change === "Movie" ? "Cinema" : "Movie"
             }`}</option>
-            {(change === "Movie" ? fetchedCinemaData : fetchedMovieData).map(
+            {(change === "Movie" ? fetchedCinemaData : fetchedMovieData)?.map(
               (item, index) => (
                 <option key={index} value={item.name}>
                   {item.name || item.moviename}

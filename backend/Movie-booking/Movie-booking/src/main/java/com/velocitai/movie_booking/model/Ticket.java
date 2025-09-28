@@ -36,5 +36,55 @@ public class Ticket {
 	private User user;
 	@OneToMany(cascade = CascadeType.ALL)
 	private List<Seat> seatInfo;
+	public String getId() {
+		return id;
+	}
+	public void setId(String id) {
+		this.id = id;
+	}
+	public double getGrandTotal() {
+		return grandTotal;
+	}
+	public void setGrandTotal(double grandTotal) {
+		this.grandTotal = grandTotal;
+	}
+	public String getMovieName() {
+		return movieName;
+	}
+	public void setMovieName(String movieName) {
+		this.movieName = movieName;
+	}
+	public String getTheatreName() {
+		return theatreName;
+	}
+	public void setTheatreName(String theatreName) {
+		this.theatreName = theatreName;
+	}
+	public String getBookingTime() {
+		return bookingTime;
+	}
+	public void setBookingTime(String bookingTime) {
+		this.bookingTime = bookingTime;
+	}
+	public String getShowTiming() {
+		return showTiming;
+	}
+	public void setShowTiming(String showTiming) {
+		this.showTiming = showTiming;
+	}
+	public User getUser() {
+		return user;
+	}
+	public void setUser(User user) {
+		this.user = user;
+	}
+	public List<Seat> getSeatInfo() {
+		return seatInfo;
+	}
+	public void setSeatInfo(List<Seat> seatInfo) {
+		this.seatInfo = seatInfo;
+	}
+	
+	
 
 }

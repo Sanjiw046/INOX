@@ -40,4 +40,61 @@ public class Movie {
 	@OneToMany(mappedBy = "movie", fetch = FetchType.LAZY) // Indicates the 'movie' field in the Show class
 	private List<Show> shows;
 
+	public long getId() {
+		return id;
+	}
+
+	public void setId(long id) {
+		this.id = id;
+	}
+
+	public String getMoviename() {
+		return moviename;
+	}
+
+	public void setMoviename(String moviename) {
+		this.moviename = moviename;
+	}
+
+	public String getMovieLanguage() {
+		return movieLanguage;
+	}
+
+	public void setMovieLanguage(String movieLanguage) {
+		this.movieLanguage = movieLanguage;
+	}
+
+	public LocalTime getDuration() {
+		return duration;
+	}
+
+	public void setDuration(LocalTime duration) {
+		this.duration = duration;
+	}
+
+	public String getGenre() {
+		return genre;
+	}
+
+	public void setGenre(String genre) {
+		this.genre = genre;
+	}
+
+	public String getMovieImage() {
+		return movieImage;
+	}
+
+	public void setMovieImage(String movieImage) {
+		this.movieImage = movieImage;
+	}
+
+	public List<Show> getShows() {
+		return shows;
+	}
+
+	public void setShows(List<Show> shows) {
+		this.shows = shows;
+	}
+
+	
 }
